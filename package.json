@@ -48,7 +48,7 @@
   "devDependencies": {
     "@babel/eslint-parser": "^7.16.0",
     "@lando/leia": "^1.0.0-beta.4",
-    "@lando/nginx": "^1.4.4",
+    "@lando/nginx": "^1.6.0",
     "@lando/python": "^1.4.3",
     "@lando/vitepress-theme-default-plus": "^1.2.0",
     "chai": "^4.3.4",

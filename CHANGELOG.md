@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated development dependency [@lando/nginx@1.6.0](https://github.com/lando/nginx/releases/tag/v1.6.0)
+
 ## v1.3.2 - [December 6, 2025](https://github.com/lando/varnish/releases/tag/v1.3.2)
 
 * Updated builder to use pinned versions of `wodby/varnish` images
